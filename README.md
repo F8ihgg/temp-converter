@@ -65,7 +65,7 @@ python test_converter.py
 ```python
 from converter import c_to_f
 
-print(c_to_f(36.6))  # 97.88
+print(round(c_to_f(36.6), 2))  # 97.88
 ```
 
 ## Лицензия
