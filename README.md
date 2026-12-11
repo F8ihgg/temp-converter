@@ -39,7 +39,7 @@
 ### Команды
 
 ```bash
-git clone https://github.com/USERNAME/temp-converter.git
+git clone https://github.com/F8ihgg/temp-converter.git
 cd temp-converter
 python main.py
 ```
